@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** F4
+- **Lớp** L3 - Track 5
 - **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
 
 ## Thành viên
@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | nguyenhung1901 | | | TV1 · EU AI Act & Điều phối ma trận: Chu trình 1 (`ngay-08/bac-eu.csv`), Lab 8 U01–U05 và ghép ma trận (`ngay-08/ma-tran.csv`), chạy kiểm tra, sinh `ket-qua/ma-tran-nghia-vu.md` |
 | 2 | hoangngochieu10012000 | | | Chuyên gia Luật AI VN & Tổng kết Lab 8: Chu trình 2 (`ngay-08/so-sanh.csv`), Lab 8 nửa sau (U06–U10), ghi chép `ngay-08/lab-8.md` |
 | 3 | buiquyanh9 | | | TV3 · Ca biên & Xếp loại capstone: Lab 8 Bước 5 (`ngay-08/tranh-luan.md`, ca biên U02 SafeScore và U06 Phát hiện gian lận, chốt cùng TV1/TV2); capstone `capstone/khung-ai/danh-muc-ai.csv` (bản danh mục Ngày 7 của nhóm) và `capstone/khung-ai/xep-loai-rui-ro.csv` |
 | 4 | mynameduyjob | | | TV4 · Khung quản trị (NIST/ISO), Charter & Sự cố: Chu trình 3 (`ngay-08/nist.csv`), mục "Tuân thủ pháp luật về AI" trong `capstone/van-hanh/charter-v0.md`, mở rộng báo cáo sự cố (`ngay-08/su-co.csv`) & QA Rubric |
@@ -21,14 +21,19 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy | Người phản biện / QA chéo |
 |---|---|---|---|---|
-| Chu trình 1 · EU AI Act | | hoangngochieu10012000 | | mynameduyjob |
-| Chu trình 2 · Luật AI Việt Nam | hoangngochieu10012000 | | mynameduyjob | |
-| Chu trình 3 · NIST AI RMF | mynameduyjob | | hoangngochieu10012000 | |
-| Lab 8 | | mynameduyjob | | hoangngochieu10012000 (ghi `lab-8.md`) |
+| Chu trình 1 · EU AI Act | nguyenhung1901 | hoangngochieu10012000 | | mynameduyjob |
+| Chu trình 2 · Luật AI Việt Nam | hoangngochieu10012000 | | mynameduyjob | nguyenhung1901 |
+| Chu trình 3 · NIST AI RMF | mynameduyjob | nguyenhung1901 | hoangngochieu10012000 | |
+| Lab 8 | | mynameduyjob | nguyenhung1901 (ma trận và kiểm tra) | hoangngochieu10012000 (ghi `lab-8.md`) |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @nguyenhung1901
+
+- Việc đã làm: Hoàn thành Chu trình 1, phân loại E1–E6 theo EU AI Act trong `ngay-08/bac-eu.csv`. Phân tích U01–U05 và điền các nghĩa vụ liên quan vào `ngay-08/ma-tran.csv`. Phối hợp ghép ma trận và kiểm tra kết quả.
+- Điều học được: Bậc rủi ro AI cần được xác định theo mục đích sử dụng và vai trò của tổ chức, không chỉ theo công nghệ. DriverFast dùng trong tuyển dụng có thể thuộc nhóm rủi ro cao theo Phụ lục III EU AI Act, trong khi xác minh sinh trắc 1:1 không mặc nhiên thuộc nhóm này. Cần đánh giá riêng nghĩa vụ của nhà cung cấp và bên triển khai, đồng thời không đồng nhất phân loại EU với pháp luật Việt Nam.
 
 ### @buiquyanh9
 
