@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | | | | |
 | 2 | hoangngochieu10012000 | | | Chuyên gia Luật AI VN & Tổng kết Lab 8: Chu trình 2 (`ngay-08/so-sanh.csv`), Lab 8 nửa sau (U06–U10), ghi chép `ngay-08/lab-8.md` |
-| 3 | | | | |
+| 3 | buiquyanh9 | | | TV3 · Ca biên & Xếp loại capstone: Lab 8 Bước 5 (`ngay-08/tranh-luan.md`, ca biên U02 SafeScore và U06 Phát hiện gian lận, chốt cùng TV1/TV2); capstone `capstone/khung-ai/danh-muc-ai.csv` (bản danh mục Ngày 7 của nhóm) và `capstone/khung-ai/xep-loai-rui-ro.csv` |
 | 4 | | | | |
 
 ## Vai trong ba chu trình và Lab 8
@@ -29,6 +29,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @buiquyanh9
+
+- Việc đã làm: Viết lập luận hai phía, kết luận có giả định và câu hỏi Pháp chế cho U02 SafeScore/U06 phát hiện gian lận trong `ngay-08/tranh-luan.md`; nhập danh mục Ngày 7 final và xếp loại đủ 11 hệ thống AI, gồm A12–A15 shadow AI, trong `capstone/khung-ai/xep-loai-rui-ro.csv`. Đồng bộ owner theo bản nhóm và đối chiếu quyết định dừng cùng 8 điều kiện của DPIA Ngày 6; ghi các giả định và điểm cần bàn giao tại `capstone/khung-ai/README.md`.
+- Điều học được: Ngoại lệ phát hiện gian lận tài chính tại Phụ lục III 5(b) không loại trừ việc một hệ thống thuộc nhóm quản lý người lao động ở 4(b); cần xét mục đích và tác động thực tế. Ngoại lệ Điều 6(3) không áp dụng khi hệ thống đã thuộc Phụ lục III và có lập hồ sơ cá nhân.
 
 ### @hoangngochieu10012000
 

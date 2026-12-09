@@ -1,24 +1,30 @@
 # Lab 8, Bước 5: hai ca biên
 
-> Mỗi ca: viết lập luận mạnh nhất cho cả hai phía trước khi kết luận. Dẫn điều luật hoặc dòng trong tóm tắt luật.
-> Xóa mọi dấu … khi điền xong.
+Phạm vi: phân tích theo thẻ U02/U06 và hai bản tóm tắt luật của bài lab. Kết luận dưới đây khớp các dòng U02/U06 hiện có trong `ma-tran.csv`; các giả định về quan hệ công việc vẫn cần Pháp chế xác nhận trước khi triển khai tại Ba Lan.
 
 ## U02 · SafeScore: có phải rủi ro cao theo EU AI Act không?
 
-**Lập luận xếp rủi ro cao:** …
+**Lập luận xếp rủi ro cao:** SafeScore đánh giá hành vi lái xe của từng tài xế; điểm thấp làm giảm thưởng và có thể dẫn tới tạm ngừng tài khoản. Theo Điều 6(2), Phụ lục III điểm 4(b), hệ thống giám sát, đánh giá hành vi hoặc ra quyết định ảnh hưởng điều kiện làm việc thuộc nhóm rủi ro cao. Với giả định quan hệ giữa CaseCo và tài xế thuộc phạm vi việc làm, quản lý người lao động hoặc tiếp cận việc tự làm, tác động tới thưởng và khả năng tiếp tục nhận cuốc là tác động thực chất. Nếu việc chấm điểm là lập hồ sơ cá nhân (profiling), ngoại lệ Điều 6(3) không áp dụng cho hệ thống đã thuộc Phụ lục III. Việc có người duyệt cuối không tự động làm mất bậc cao.
 
-**Lập luận không xếp rủi ro cao:** …
+**Lập luận không xếp rủi ro cao:** Nếu sản phẩm chỉ phản hồi kỹ thuật về chuyến đi để tài xế tự cải thiện, không đánh giá cá nhân và không ảnh hưởng thưởng, phân công cuốc hay việc tiếp tục làm việc, có thể lập luận mục đích sử dụng không thuộc điểm 4(b). Với một chức năng thủ tục hoặc chuẩn bị hẹp đã thuộc Phụ lục III, nhà cung cấp chỉ có thể viện Điều 6(3) khi chứng minh không gây rủi ro đáng kể, không ảnh hưởng thực chất tới quyết định và không lập hồ sơ cá nhân. Đây là lập luận cho một cấu hình khác; thẻ U02 hiện mô tả rõ giảm thưởng và tạm ngừng tài khoản nên chưa đáp ứng. Danh xưng tài xế là đối tác độc lập cũng chưa đủ để kết luận nằm ngoài phạm vi việc làm/tự làm.
 
-**Kết luận của nhóm:** …
+**Kết luận của nhóm:** Giữ `bac_eu = CAO` theo Điều 6(2), Phụ lục III điểm 4(b), với giả định quan hệ công việc nêu trên; `muc_vn = THAP` theo Điều 9 và danh mục QĐ 33/2026 trong tài liệu lab, vì quản lý người lao động chưa có trong danh mục. Mức thấp theo luật AI Việt Nam không có nghĩa tác động thấp hay được miễn yêu cầu bảo vệ dữ liệu. Giữ quyết định `DUNG` cho cấu hình SafeScore 0.9 theo bàn giao DPIA Ngày 6; chỉ xét mở lại sau khi có bằng chứng hoàn thành đủ 8 điều kiện, kiểm thử công bằng, giám sát có quyền can thiệp và khiếu nại. Khi mở tại EU, CaseCo vừa xây vừa dùng hệ thống nên phải chuẩn bị nghĩa vụ nhà cung cấp và bên triển khai; mốc Phụ lục III theo tóm tắt lab là 2/12/2027, không phải lý do bỏ qua quyết định dừng hiện tại.
 
-**Câu hỏi cần Pháp chế trả lời:** …
+**Câu hỏi cần Pháp chế trả lời:** (1) Hợp đồng và cách điều hành tài xế tại Ba Lan có thuộc phạm vi điểm 4(b), kể cả tiếp cận việc tự làm, không? (2) Điểm có gắn với từng cá nhân để đánh giá hành vi và cấu thành profiling không; dữ liệu nào chứng minh? (3) Ai có quyền đảo quyết định giảm thưởng/ngừng tài khoản, trong thời hạn nào, và có thể ngăn tác động trước khi quyết định có hiệu lực không? (4) Ai xác nhận đủ 8 điều kiện DPIA trước khi cho chạy lại?
 
 ## U06 · Phát hiện gian lận: có phải rủi ro cao theo EU AI Act không?
 
-**Lập luận xếp rủi ro cao:** …
+**Lập luận xếp rủi ro cao:** U06 tự chấm điểm cuốc xe rồi khóa tài khoản tài xế và giữ tiền 7 ngày. Nếu tài khoản là điều kiện để làm việc, quyết định này trực tiếp ảnh hưởng khả năng nhận cuốc và thu nhập; việc đánh giá hành vi tài xế thuộc Phụ lục III điểm 4(b), Điều 6(2). Ngoại lệ phát hiện gian lận tài chính nằm trong điểm 5(b) về đánh giá khả năng/chấm điểm tín dụng, không phải miễn trừ chung cho mọi hệ thống có tên chống gian lận. Vì vậy, dù không thuộc nhóm tín dụng, hệ thống vẫn có thể thuộc nhóm quản lý người lao động. Nếu chấm điểm gắn với từng tài xế là profiling thì không thể dùng Điều 6(3) để miễn bậc cao sau khi đã xác định thuộc Phụ lục III.
 
-**Lập luận không xếp rủi ro cao:** …
+**Lập luận không xếp rủi ro cao:** Nếu chức năng thực tế chỉ sàng lọc giao dịch bất thường nhằm phát hiện gian lận tài chính, không chấm điểm tín dụng, không đánh giá hành vi cá nhân để quản lý công việc và không quyết định quyền nhận cuốc, có cơ sở viện ngoại lệ tại điểm 5(b) và lập luận không thuộc điểm 4(b). Một công cụ chỉ chuyển cảnh báo giao dịch cho người kiểm tra cũng có thể là chức năng chuẩn bị hẹp, nhưng phải chứng minh điều kiện Điều 6(3), gồm không profiling và không ảnh hưởng đáng kể tới quyết định. Thẻ U06 hiện tự khóa tài khoản và giữ tiền nên lập luận này yếu hơn. Cần phân biệt kiểm tra một cuốc xe với lập hồ sơ người tài xế qua nhiều cuốc; không mặc định mọi phát hiện bất thường đều là profiling.
 
-**Kết luận của nhóm:** …
+**Kết luận của nhóm:** Giữ `bac_eu = CAO` theo Điều 6(2), Phụ lục III điểm 4(b), với giả định khóa tài khoản cản trở quan hệ công việc và hệ thống đánh giá hành vi tài xế; ngoại lệ điểm 5(b) không loại trừ căn cứ độc lập này. Giữ `muc_vn = THAP` theo Điều 9 và danh mục QĐ 33/2026 của lab: chống gian lận cuốc xe nội bộ không đồng nghĩa quyết định cấp tín dụng tự động trong lĩnh vực ngân hàng. Giữ `TIEP_TUC_CO_DIEU_KIEN` trong ma trận: chưa đưa cơ chế khóa/giữ tiền tự động hiện tại vào vận hành; phải có người có thẩm quyền rà soát trước quyết định bất lợi, khiếu nại nhanh, kiểm thử sai dương và nhật ký. CaseCo xây và dùng hệ thống nên chuẩn bị cả hai nhóm nghĩa vụ EU. Không đồng nhất cấu hình U06 giữ tiền 7 ngày với A05 của danh mục capstone hiện có (giữ tiền cuốc nghi gian lận, xem lại trong 24 giờ); A05 phải được đánh giá theo mục đích riêng.
 
-**Câu hỏi cần Pháp chế trả lời:** …
+**Câu hỏi cần Pháp chế trả lời:** (1) Mục đích được ghi trong tài liệu kỹ thuật là phát hiện gian lận giao dịch hay đánh giá tài xế, và hệ thống có tái sử dụng điểm để phân công/khóa tài khoản không? (2) Căn cứ nào cho phép khóa tài khoản và giữ tiền 7 ngày, và cơ chế xem xét trước quyết định có bảo đảm quyền khiếu nại không? (3) Điểm có tổng hợp hành vi theo cá nhân thành profiling không? (4) Tại Ba Lan, phạm vi quan hệ công việc có làm phát sinh điểm 4(b) độc lập với ngoại lệ 5(b) không? (5) Nếu bỏ tự khóa, ai lập và phê duyệt đánh giá lại trước khi thay bậc?
+
+## Nguồn đối chiếu
+
+- `du-lieu/the-tinh-huong.csv`: mục đích, thị trường và tác động của U02/U06.
+- `du-lieu/eu-ai-act-tom-tat.md`: Điều 2, Điều 6(2)–(3), Phụ lục III điểm 4(b), 5(b) và mốc áp dụng Phụ lục III.
+- `du-lieu/luat-ai-vn-tom-tat.md`: Điều 9, danh mục QĐ 33/2026 và yêu cầu bảo vệ dữ liệu áp dụng ở mọi mức.
+- `du-lieu/nghia-vu.csv`: nghĩa vụ theo vai. Đã đối chiếu DPIA Ngày 6 của nhóm, [`ngay-06/dpia.md`](https://github.com/nguyenhung1901/K5-L3-Track5-DAY06-NguyenVanHung-2A202603816-PrivacyLaw/blob/main/ngay-06/dpia.md) mục 6 (07/12/2026): dừng cấu hình 0.9, gồm 8 điều kiện về căn cứ sinh trắc, tắt thu thừa của SDK, cấm huấn luyện từ ảnh, sửa quyết định tự động và có kháng nghị, giảm thu cảm biến, thiết lập TTL, xác minh chuyển dữ liệu và đánh giá lại bằng chứng kiểm thử. Tài liệu mô tả điều kiện đề xuất, chưa chứng minh đã hoàn tất.
