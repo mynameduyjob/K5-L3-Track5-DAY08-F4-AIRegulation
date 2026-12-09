@@ -1,6 +1,6 @@
 # Lab 8: ghi chép của nhóm
 
-**Nhóm:** (cập nhật tên nhóm từ `TEAM.md`)   **Thành viên có mặt:** `@hoangngochieu10012000` (cập nhật thêm 3 thành viên từ `TEAM.md`)
+**Nhóm:** F4   **Thành viên có mặt:** `@nguyenhung1901`, `@hoangngochieu10012000`, `@buiquyanh9`, `@mynameduyjob`
 
 ## Ba câu hỏi
 
