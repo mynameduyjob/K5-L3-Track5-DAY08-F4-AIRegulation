@@ -2,7 +2,7 @@
 
 - **Tên nhóm** F4
 - **Lớp** L3 - Track 5
-- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
+- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi** DNA
 
 ## Thành viên
 
@@ -21,10 +21,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy | Người phản biện / QA chéo |
 |---|---|---|---|---|
-| Chu trình 1 · EU AI Act | nguyenhung1901 | hoangngochieu10012000 | | mynameduyjob |
-| Chu trình 2 · Luật AI Việt Nam | hoangngochieu10012000 | | mynameduyjob | nguyenhung1901 |
-| Chu trình 3 · NIST AI RMF | mynameduyjob | nguyenhung1901 | hoangngochieu10012000 | |
-| Lab 8 | | mynameduyjob | nguyenhung1901 (ma trận và kiểm tra) | hoangngochieu10012000 (ghi `lab-8.md`) |
+| Chu trình 1 · EU AI Act | nguyenhung1901 | hoangngochieu10012000 | buiquyanh9 | mynameduyjob |
+| Chu trình 2 · Luật AI Việt Nam | hoangngochieu10012000 | buiquyanh9 | mynameduyjob | nguyenhung1901 |
+| Chu trình 3 · NIST AI RMF | mynameduyjob | nguyenhung1901 | hoangngochieu10012000 | buiquyanh9 |
+| Lab 8 | buiquyanh9 (`tranh-luan.md`, xếp loại capstone) | mynameduyjob | nguyenhung1901 (ma trận và kiểm tra) | hoangngochieu10012000 (ghi `lab-8.md`) |
 
 ## INDIVIDUAL
 
